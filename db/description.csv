@@ -79,3 +79,4 @@ EPOCH,OBS_FREQ,FOOTPRINT,PITCH,ROTATION,DURATION,POL_MODE,DATABASE,PRODUCT_ROOT
 83,864.5,square_6x6,1.05,45.0,900.0,pa_fixed,epoch_83,/askapbuffer/payne/len067/science-processing
 84,864.5,square_6x6,1.05,45.0,900.0,pa_fixed,epoch_84,/askapbuffer/payne/len067/science-processing
 85,864.5,square_6x6,1.05,45.0,900.0,pa_fixed,epoch_85,/askapbuffer/payne/len067/science-processing
+86,864.5,square_6x6,1.05,45.0,900.0,pa_fixed,epoch_86,/askapbuffer/payne/len067/science-processing
